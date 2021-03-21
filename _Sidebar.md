@@ -21,5 +21,5 @@
 * [[PlaceholderAPI]]
 * [[TrMenu]]
 
-[[开发者]]  
+[[开发者]]
 * [[API]]
